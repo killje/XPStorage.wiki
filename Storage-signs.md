@@ -12,12 +12,14 @@ For example you can have one sign next to your mob grinder and one sign next to 
 
 # Local group storage
 > More information about group storage can be found at the [Group storage](Group-storage) page
+
 Sometimes you would like to share your experience with another player. For instance if you are xp farming, while your friend wants to craft epic loot with the xp that you gathered. This is possible with a local group storage sign.
 
 Once you have created this sign, you can add your friend as a member of the xp storage. It is even possible to allow or disallow that friend to add or remove players from the sign.
 
 # Ender group storage
 > More information about group storage can be found at the [Group storage](Group-storage) page
+
 Sometimes you want to combine the ability to share xp of the group's local storage sign with the versatility of the ender player storage sign. This is possible with the ender group storage sign.
 
 This sign allows you to add your friends to a network of multiple signs that share a common xp storage. It's easily possible to give fellow members the permissions to add or remove player and permissions to add or remove additional signs.
