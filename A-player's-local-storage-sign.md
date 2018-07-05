@@ -1,1 +1,0 @@
-These are the simplest kind of storage signs. These signs that can be used by only a single player. Also, they store their xp in a sign in a single specific spot. Therefore if you create multiple of this kind of sign, each sign will have its own xp storage.
