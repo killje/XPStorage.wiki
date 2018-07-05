@@ -1,0 +1,3 @@
+Sometimes you would like to share your experience with another player. For instance if you are xp farming, while your friend wants to craft epic loot with the xp that you gathered. This is possible with a group's local storage sign.
+
+Once you have created this sign, you can add your friend as a member of the xp storage. It is even possible to allow or disallow that friend to add or remove players from the sign. We will talk about that more in depth later.
