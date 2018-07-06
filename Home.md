@@ -9,6 +9,9 @@ Here you can find information about how to create and use XPStorage signs
    - [Local group storage](Storage-signs#local-group-storage)
    - [Ender group storage](Storage-signs#ender-group-storage)
  - [Creating your first xp storage sign](Your-first-sign)
+   - [Creating the sign](Your-first-sign#creating-your-sign)
+   - [Using your sign](Your-first-sign#using-your-sign)
+   - [Changing your sign](Your-first-sign#changing-your-sign)
  - Managing group XPStorage signs
    - [Add or remove player from group storage](Group-storage#add-or-remove-player-to-group-storage)
    - [Permission to add or remove players](Group-storage#permission-to-add-or-remove-players)
