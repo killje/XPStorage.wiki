@@ -20,3 +20,14 @@ Here you can find information about how to create and use XPStorage signs
      - [Permission to create or delete group storage signs](Group-storage#permission-to-create-or-delete-group-storage-signs)
      - [Change group name](Group-storage#change-group-name)
      - [Change group icon](Group-storage#change-group-icon)
+ - [Permissions](Permissions):
+   - [xpstorage.create.*](Permissions#create)
+   - [xpstorage.createnewgroup](Permissions#create-new-group)
+   - [xpstorage.openguiothers](Permissions#open-gui-others)
+   - [xpstorage.changeowner](Permissions#change=owner)
+   - [xpstorage.showuuid](Permissions#show-uuid)
+   - [xpstorage.xpreloadgui](Permissions#xpreloadgui)
+   - [xpstorage.xpstorage](Permissions#xpstorage)
+ - [Commands](Commands):
+   - [XPStorage](Commands#xpstorage)
+   - [XPReloadGUI](Commands#XPReloadGUI)
